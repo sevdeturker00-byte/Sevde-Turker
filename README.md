@@ -1,2 +1,1 @@
-# Sevde-Turker
-My personal repository
+# About me
